@@ -1,0 +1,158 @@
+[
+  {
+    "region": "w00",
+    "feature": "ink",
+    "source": "https://huggingface.co/buckets/SharpMeow/dinovol-embeddings/resolve/PHerc0841/20250821151531-dinovol_8um_ps192_102126.zarr",
+    "ct_volume": "s3://vesuvius-challenge-open-data/PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr",
+    "mesh_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0841/segments/20260220213127-w00/mesh/20260220213127-on-20250821151531-9.366um.tifxyz",
+    "mesh_coordinate_sha256": {
+      "x.tif": "e9ecdbe1481d9d50303cefe51d83e65dfa129f32e9921a4d28adc5b689326b9e",
+      "y.tif": "ba2567e70adfa7a12b72448aa3b39f176a4156896085b429938e491507eff97f",
+      "z.tif": "14a84cadd3a2216b0a32b3d3cc3852877f17a73c3564041779b95d5496c50762",
+      "meta.json": "cd1cb9722578a2fa2af59e3e32b0fdf1a6a9dc154d2169211e5884f9a2a43e5a"
+    },
+    "registered_crop_origin_yx": [
+      2006,
+      2286
+    ],
+    "step_uv_voxels": 4,
+    "offsets_um": [
+      -37.464,
+      0,
+      37.464
+    ],
+    "output_shape": [
+      3,
+      48,
+      48,
+      32
+    ],
+    "valid_vectors": 6912,
+    "max_difference_from_scipy": 8.940696716308594e-08,
+    "near_far_offset_cosine_median": 0.6486144065856934,
+    "render_seconds_including_cache_misses": 0.482,
+    "dense_reference_bbox_storage_bytes": 3825000,
+    "chunks": {
+      "requested_chunk_pairs": 12,
+      "cache_hits": 8,
+      "absent_pairs": 0
+    }
+  },
+  {
+    "region": "grown-a",
+    "feature": "dense",
+    "source": "https://huggingface.co/buckets/SharpMeow/dinovol-embeddings/resolve/PHerc0841/20250821151531-dinovol_8um_ps192_102126.zarr",
+    "ct_volume": "s3://vesuvius-challenge-open-data/PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr",
+    "mesh_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0841/segments/20260220214732-auto_grown_20260220144552896/mesh/20260220214732-on-20250821151531-9.366um.tifxyz",
+    "mesh_coordinate_sha256": {
+      "x.tif": "6da341cd503cc3ceaf96f6f559d7e3c7bc2ef23ddafce6fd60551fb9d070b942",
+      "y.tif": "44006942ed2c9529369a861c34ce2343be62d2743329ccee702a1b6db4e79d8b",
+      "z.tif": "35bcd9970826808800fefe0a62db0e49f0fa4a6f04a1272ca74ef3eae845dfee",
+      "meta.json": "30d5863f2dac76c52ea32141f69dd4303e92324dd3de3d86c7588d9612e44e68"
+    },
+    "registered_crop_origin_yx": [
+      1066,
+      2026
+    ],
+    "step_uv_voxels": 4,
+    "offsets_um": [
+      -37.464,
+      0,
+      37.464
+    ],
+    "output_shape": [
+      3,
+      48,
+      48,
+      64
+    ],
+    "valid_vectors": 6912,
+    "max_difference_from_scipy": 8.940696716308594e-08,
+    "near_far_offset_cosine_median": 0.3636305630207062,
+    "render_seconds_including_cache_misses": 0.253,
+    "dense_reference_bbox_storage_bytes": 5854464,
+    "chunks": {
+      "requested_chunk_pairs": 7,
+      "cache_hits": 9,
+      "absent_pairs": 0
+    }
+  },
+  {
+    "region": "grown-b",
+    "feature": "tokens_unit",
+    "source": "https://huggingface.co/buckets/SharpMeow/dinovol-embeddings/resolve/PHerc0841/20250821151531-dinovol_8um_ps192_102126.zarr",
+    "ct_volume": "s3://vesuvius-challenge-open-data/PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr",
+    "mesh_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0841/segments/20260221022814-auto_grown_20260220174252405/mesh/20260221022814-on-20250821151531-9.366um.tifxyz",
+    "mesh_coordinate_sha256": {
+      "x.tif": "912895f58e1572f2b3ee43704e71f1b2e055af7b70f2d904168182a7e7b68e97",
+      "y.tif": "49db4ef0e1fd68b107f12b940840afddbeb367fde1bffdbce99488fd84d86df0",
+      "z.tif": "5fcf84a80ba590b3ab218da5aeb7780e4da8763cf45f4c9f7dee73bbfc6a1cb2",
+      "meta.json": "b597fd8d7b08acc38c8ef1bb78d8596fa4b2797610e0923b499932d23d6c8bc0"
+    },
+    "registered_crop_origin_yx": [
+      2646,
+      2846
+    ],
+    "step_uv_voxels": 4,
+    "offsets_um": [
+      -37.464,
+      0,
+      37.464
+    ],
+    "output_shape": [
+      3,
+      48,
+      48,
+      480
+    ],
+    "valid_vectors": 6912,
+    "max_difference_from_scipy": 1.1920928955078125e-07,
+    "near_far_offset_cosine_median": 0.5335429906845093,
+    "render_seconds_including_cache_misses": 0.69,
+    "dense_reference_bbox_storage_bytes": 6052956,
+    "chunks": {
+      "requested_chunk_pairs": 13,
+      "cache_hits": 9,
+      "absent_pairs": 0
+    }
+  },
+  {
+    "region": "w035",
+    "feature": "ink",
+    "source": "https://huggingface.co/buckets/SharpMeow/dinovol-embeddings/resolve/pherc0139-9362-l0-dinovol640k/z5024-5216.zarr",
+    "ct_volume": "s3://vesuvius-challenge-open-data/PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr",
+    "mesh_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0139/segments/20260317000000-w035_2026031718/mesh/20260317000000-on-20250728140407-9.362um.tifxyz",
+    "mesh_coordinate_sha256": {
+      "x.tif": "d827a5d2e51035c91da74b5fba4fea55c9df9d8f58c6ec7f534d6012ee2f7b69",
+      "y.tif": "41f1df324572b68450f4da92dcd4598844f602982f1965e5bea67e6de080d664",
+      "z.tif": "b61f8bbcd9cb538f43cd72678fd4d38a25cc1643daa4bcfdd7f2e9954f9a1e81",
+      "meta.json": "11752e63185cc6bc8842cf6f4d7aef84a7e3ec7b0b4eb5c10bf99842e7cd8dda"
+    },
+    "registered_crop_origin_yx": [
+      2458,
+      2338
+    ],
+    "step_uv_voxels": 4,
+    "offsets_um": [
+      -37.448,
+      0,
+      37.448
+    ],
+    "output_shape": [
+      3,
+      32,
+      32,
+      32
+    ],
+    "valid_vectors": 3072,
+    "max_difference_from_scipy": 1.1920928955078125e-07,
+    "near_far_offset_cosine_median": 0.776520848274231,
+    "render_seconds_including_cache_misses": 11.091,
+    "dense_reference_bbox_storage_bytes": 1108536,
+    "chunks": {
+      "requested_chunk_pairs": 5,
+      "cache_hits": 0,
+      "absent_pairs": 0
+    }
+  }
+]

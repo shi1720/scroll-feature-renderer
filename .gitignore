@@ -1,0 +1,9 @@
+/*
+!/.gitignore
+!/LICENSE
+!/README.md
+!/requirements.txt
+!/render_features.py
+!/test_render_features.py
+!/verify_real.py
+!/evidence-w00-grown-a-grown-b-w035.json
